@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maximsamus.github.io/neyroseti-dlya-biznesa/sitemap.xml
